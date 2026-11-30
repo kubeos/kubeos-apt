@@ -67,3 +67,14 @@ Set `KUBEOS_PUBLISH_DRY_RUN=1` to see exactly what would be uploaded.
   R2 + GPG secrets wired first).
 - The archive signing key: generated once, private half only in GitHub secrets, backup
   offline; public half published here and shipped inside the ISO.
+
+## Licence
+
+kubeos-apt is part of KubeOS and is licensed under the **GNU Affero General Public
+License, version 3** — the full text is in [`LICENSE`](LICENSE). It is not a Debian
+package (nothing here is installed on a node), which is why the licence lives at the
+repository root instead of in a `debian/copyright`.
+
+The `.deb` files this tooling publishes carry their own `debian/copyright`; the
+third-party binaries some of them redistribute (Kubernetes, containerd, etcd, the
+pause image) keep their own licences.
